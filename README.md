@@ -82,7 +82,41 @@ flowchart LR
 
 ## 🗂️ More projects
 
-🚧 *More projects are being added here — same card format as above.*
+### 🏨 ASYA Concierge — from guest chat to hotel operations
+
+Guests scan a QR code in their room to ask questions or request help in their preferred language. Staff can follow each request from the first message to resolution.
+
+- **Hotel knowledge** — staff publish approved answers about services, opening hours and policies.
+- **Guest recovery** — ASYA flags complaints for human follow-up, even when the guest hasn't explicitly asked for help.
+- **Accountability** — the dashboard records who changed a request’s status or assigned team.
+
+![ASYA hotel operations dashboard with four sample requests and room QR activity](assets/asya-concierge.png)
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+
+> 🔒 *Private source code · Dashboard shown with demo data.*
+
+---
+
+### 🪪 Nexora CardIntel — from business cards to searchable contacts
+
+I built Nexora for teams that return from trade shows with stacks of business cards and need to decide which suppliers to follow up with.
+
+- **Card capture** — Gemini extracts names, roles, companies and contact details from a photo.
+- **Company research** — Google Search adds context about each company to help classify suppliers.
+- **Source verification** — teams can check extracted details against the original card image stored in GridFS.
+
+![Nexora CardIntel landing page introducing business card scanning and supplier research](assets/nexora-cardintel.png)
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=flat-square&logo=mongodb&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+
+> 🔒 *Private source code.*
 
 <!--
   ADD A PROJECT: copy the template below, fill it in, drop a screenshot in assets/,
