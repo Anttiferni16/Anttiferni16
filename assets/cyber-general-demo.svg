@@ -1,0 +1,74 @@
+<svg viewBox="0 0 680 468" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="678" height="466" rx="12" fill="#ffffff" stroke="#e3e3e0"/>
+<path d="M1 13 a12 12 0 0 1 12 -12 h654 a12 12 0 0 1 12 12 v24 h-678 z" fill="#f4f4f3" stroke="#e3e3e0"/>
+<circle cx="22" cy="19" r="5" fill="#E24B4A"/><circle cx="40" cy="19" r="5" fill="#EF9F27"/><circle cx="58" cy="19" r="5" fill="#97C459"/>
+<text x="340" y="24" text-anchor="middle" font-size="13" font-weight="500" fill="#6b6b68">Cyber-General  —  Module Réseau</text>
+<line x1="250" y1="37" x2="250" y2="467" stroke="#e3e3e0"/>
+
+<text x="22" y="62" font-size="13" font-weight="500" fill="#1a1a19">Configuration</text>
+
+<text x="22" y="88" font-size="11" fill="#8a8a86">Cible</text>
+<rect x="22" y="94" width="206" height="30" rx="6" fill="#fafafa" stroke="#e3e3e0"/>
+<text x="32" y="113" font-size="12" font-family="ui-monospace, Menlo, monospace" fill="#1a1a19">scanme.nmap.org, 127.0.0.1</text>
+
+<text x="22" y="142" font-size="11" fill="#8a8a86">N° d'autorisation</text>
+<rect x="22" y="148" width="206" height="30" rx="6" fill="#fafafa" stroke="#e3e3e0"/>
+<text x="32" y="167" font-size="12" font-family="ui-monospace, Menlo, monospace" fill="#1a1a19">LAB-2026-001</text>
+
+<text x="22" y="196" font-size="11" fill="#8a8a86">Profil</text>
+<rect x="22" y="202" width="206" height="30" rx="6" fill="#fafafa" stroke="#e3e3e0"/>
+<text x="32" y="221" font-size="12" fill="#1a1a19">Standard</text>
+<text x="214" y="221" font-size="12" fill="#8a8a86">▾</text>
+
+<text x="22" y="252" font-size="11" fill="#8a8a86">Contrôles</text>
+<rect x="22" y="262" width="100" height="26" rx="13" fill="#E1F5EE"/><text x="38" y="279" font-size="11" fill="#0F6E56">● TLS / SSL</text>
+<rect x="150" y="262" width="100" height="26" rx="13" fill="#E1F5EE"/><text x="172" y="279" font-size="11" fill="#0F6E56">● SSH</text>
+<rect x="22" y="294" width="100" height="26" rx="13" fill="#efefef"/><text x="38" y="311" font-size="11" fill="#5E5E5E">○ SMB</text>
+<rect x="150" y="294" width="100" height="26" rx="13" fill="#efefef"/><text x="170" y="311" font-size="11" fill="#5E5E5E">○ SNMP</text>
+
+<rect x="22" y="336" width="206" height="36" rx="8" fill="#185FA5"/>
+<text x="125" y="359" text-anchor="middle" font-size="13" font-weight="500" fill="#ffffff">Lancer l'audit</text>
+
+<rect x="22" y="388" width="206" height="58" rx="8" fill="#f4f4f3"/>
+<text x="34" y="408" font-size="11" fill="#8a8a86">Garde-fous actifs</text>
+<text x="34" y="426" font-size="11" fill="#5E5E5E">✓ Autorisation · ✓ Exclusions</text>
+<text x="34" y="440" font-size="11" fill="#5E5E5E">✓ Débit borné · ✗ DoS / exploit</text>
+
+<text x="266" y="62" font-size="13" font-weight="500" fill="#1a1a19">Terminal en direct</text>
+<rect x="266" y="72" width="398" height="150" rx="8" fill="#fafafa" stroke="#e3e3e0"/>
+<g font-family="ui-monospace, Menlo, monospace" font-size="11">
+<text x="278" y="92" fill="#639922">[preflight]</text><text x="352" y="92" fill="#5E5E5E">périmètre 2 hôtes · autorisation OK</text>
+<text x="278" y="110" fill="#639922">[scan]</text><text x="352" y="110" fill="#5E5E5E">nmap -sT -sV · 2 ports ouverts</text>
+<text x="278" y="128" fill="#639922">[enum]</text><text x="352" y="128" fill="#5E5E5E">TLS : testssl 127.0.0.1:8443…</text>
+<text x="352" y="146" fill="#5E5E5E">SSH : ssh-audit scanme:22…</text>
+<text x="278" y="164" fill="#639922">[audit]</text><text x="352" y="164" fill="#5E5E5E">audit.json · consistency OK</text>
+<text x="278" y="182" fill="#639922">[report]</text><text x="352" y="182" fill="#5E5E5E">Rapport_CG-NET-…docx (FR + EN)</text>
+<text x="278" y="206" fill="#185FA5">✓ terminé</text><text x="352" y="206" fill="#8a8a86">6 constats · 0 faux positif confirmé</text>
+</g>
+
+<text x="266" y="248" font-size="13" font-weight="500" fill="#1a1a19">Constats (avec niveau de preuve)</text>
+
+<rect x="266" y="260" width="398" height="40" rx="8" fill="#ffffff" stroke="#e3e3e0"/><rect x="266" y="260" width="4" height="40" fill="#E24B4A"/>
+<text x="282" y="278" font-size="12" font-weight="500" fill="#1a1a19">NET-03 · Configuration TLS/SSL faible</text>
+<text x="282" y="293" font-size="11" fill="#8a8a86">RC4, 3DES négociés · testssl.sh</text>
+<rect x="566" y="268" width="42" height="20" rx="10" fill="#FCEBEB"/><text x="572" y="282" font-size="11" fill="#A32D2D">HIGH</text>
+<rect x="614" y="268" width="38" height="20" rx="10" fill="#1D9E75"/><text x="623" y="282" font-size="11" fill="#ffffff">E3</text>
+
+<rect x="266" y="306" width="398" height="40" rx="8" fill="#ffffff" stroke="#e3e3e0"/><rect x="266" y="306" width="4" height="40" fill="#E24B4A"/>
+<text x="282" y="324" font-size="12" font-weight="500" fill="#1a1a19">NET-05 · Algorithmes SSH faibles</text>
+<text x="282" y="339" font-size="11" fill="#8a8a86">diffie-hellman-group1-sha1 · ssh-audit</text>
+<rect x="566" y="314" width="42" height="20" rx="10" fill="#FCEBEB"/><text x="572" y="328" font-size="11" fill="#A32D2D">HIGH</text>
+<rect x="614" y="314" width="38" height="20" rx="10" fill="#1D9E75"/><text x="623" y="328" font-size="11" fill="#ffffff">E3</text>
+
+<rect x="266" y="352" width="398" height="40" rx="8" fill="#ffffff" stroke="#e3e3e0"/><rect x="266" y="352" width="4" height="40" fill="#EF9F27"/>
+<text x="282" y="370" font-size="12" font-weight="500" fill="#1a1a19">NET-01 · Service en clair (HTTP)</text>
+<text x="282" y="385" font-size="11" fill="#8a8a86">port 80 · observé directement · nmap</text>
+<rect x="552" y="360" width="56" height="20" rx="10" fill="#FAEEDA"/><text x="558" y="374" font-size="11" fill="#854F0B">MEDIUM</text>
+<rect x="614" y="360" width="38" height="20" rx="10" fill="#1D9E75"/><text x="623" y="374" font-size="11" fill="#ffffff">E3</text>
+
+<rect x="266" y="398" width="398" height="40" rx="8" fill="#ffffff" stroke="#e3e3e0"/><rect x="266" y="398" width="4" height="40" fill="#EF9F27"/>
+<text x="282" y="416" font-size="12" font-weight="500" fill="#1a1a19">NET-02 · Version logicielle obsolète</text>
+<text x="282" y="431" font-size="11" fill="#8a8a86">piste à confirmer (bannière) · nmap</text>
+<rect x="552" y="406" width="56" height="20" rx="10" fill="#FAEEDA"/><text x="558" y="420" font-size="11" fill="#854F0B">MEDIUM</text>
+<rect x="614" y="406" width="38" height="20" rx="10" fill="#EF9F27"/><text x="623" y="420" font-size="11" fill="#ffffff">E1</text>
+</svg>
